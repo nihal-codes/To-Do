@@ -9,7 +9,7 @@
 
 @font-face {
   font-family: "VG";
-  src: url("/home/codes/To-Do-App/To-Do/src/assets/fonts/VG5000-Regular.otf");
+  src: url("/home/codes/To-Do-App/To-Do/public/fonts/VG5000-Regular.otf");
 }
 
 .font-VG {
@@ -18,7 +18,7 @@
 
 @font-face {
   font-family: "WF";
-  src: url("/home/codes/To-Do-App/To-Do/src/assets/fonts/W95FA.otf");
+  src: url("/home/codes/To-Do-App/To-Do/public/fonts/W95FA.otf");
 }
 
 .font-WF {
