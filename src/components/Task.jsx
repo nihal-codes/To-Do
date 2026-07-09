@@ -121,8 +121,8 @@ const Task = () => {
 
   return (
     <>
-    <div className="bg-green-300 py-4 pr-6 pl-4 border-y-2 border-r-2 flex  items-center ">
-      <div className="bg-(--bg) border-3 w-fit p-8">
+    <div className="bg-green-300 py-12 px-12 border-y-2 w-full border-r-2 flex  items-start ">
+      <div className="bg-(--bg) border-3 w-full p-8 px-12 ">
         <div className="flex gap-4 mb-8">
 
           <input value={input} type="text" placeholder="Add Task" autoCapitalize="sentences"
