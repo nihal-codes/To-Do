@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+:root {
+  --pm: #4E8DD8;
+  --sc: #FF0080;
+  --dk: #1B1F3B;
+  --bg: #cac9c9;
+}
+
+@font-face {
+  font-family: "VG";
+  src: url("/home/codes/To-Do-App/To-Do/src/assets/fonts/vg5000/vg5000/fonts/VG5000-Regular.otf");
+}
+
+.font-VG {
+  font-family: "VG", sans-serif;
+}
+
+@font-face {
+  font-family: "WF";
+  src: url("/home/codes/To-Do-App/To-Do/src/assets/fonts/W95FA/W95FA/W95FA.otf");
+}
+
+.font-WF {
+  font-family: "WF", sans-serif;
+}
+
