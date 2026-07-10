@@ -1,13 +1,12 @@
 import { useEffect, useState } from "react";
-import Card from "./Card"
+import Card from "./Card";
 import Button from "./Button";
 import Button2 from "./Button2";
-import 'remixicon/fonts/remixicon.css'
+import 'remixicon/fonts/remixicon.css';
 import Filter from "./Filter";
 import CheckList from "./CheckList";
 
 const Task = () => {
-
   const [data, setData] = useState([]);
   const [input, setInput] = useState("");
   const [dueDate, setDueDate] = useState("");
@@ -121,9 +120,9 @@ const Task = () => {
 
   return (
     <>
-    <div className="bg-green-300 py-12 px-12 border-y-2 w-full border-r-2 flex  items-start ">
-      <div className="bg-(--bg) border-3 w-full p-8 px-12 ">
-        <div className="flex gap-4 mb-8">
+    <div className="bg-green-300 p-4 lg:p-12 w-full border-x-2 border-b-2 lg:border-y-2 lg:border-r-2 lg:border-l-0 flex  items-start ">
+      <div className="bg-(--bg) border-3 w-full p-4 lg:p-8 lg:px-12 ">
+        <div className="flex flex-col lg:flex-row gap-4 mb-8">
 
           <input value={input} type="text" placeholder="Add Task" autoCapitalize="sentences"
           className="border-3
@@ -136,30 +135,32 @@ const Task = () => {
           onChange={(e) => (setInput(e.target.value))}
           onKeyDown={handleKeyDown}
           />
-
-          <input type="date" value={dueDate}
-          className="
-          w-44
-          px-3
-          py-2
-          bg-yellow-300
-          border-3
-          border-black
-          rounded-lg
-          font-bold
-          shadow-[4px_4px_0px_0px_black]
-          transition-all
-          duration-150
-          active:outline-none
-          active:bg-yellow-200
-          active:translate-x-1
-          active:translate-y-1
-          active:shadow-none
-          "
-          onChange={(e) => setDueDate(e.target.value)}
-          />
           
-          <Button onClick= {() => {addNewTask()}}>Add Task</Button>
+          <div className="flex gap-4">
+            <input type="date" value={dueDate}
+            className="
+            w-44
+            px-3
+            py-2
+            bg-yellow-300
+            border-3
+            border-black
+            rounded-lg
+            font-bold
+            shadow-[4px_4px_0px_0px_black]
+            transition-all
+            duration-150
+            active:outline-none
+            active:bg-yellow-200
+            active:translate-x-1
+            active:translate-y-1
+            active:shadow-none
+            "
+            onChange={(e) => setDueDate(e.target.value)}
+            />
+            
+            <Button onClick= {() => {addNewTask()}}>Add Task</Button>
+          </div>
 
 
         </div>

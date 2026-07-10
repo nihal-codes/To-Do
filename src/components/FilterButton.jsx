@@ -18,7 +18,6 @@ export default function FilterButton ({children, onClick}) {
         active:shadow-none
         focus:bg-cyan-300
         cursor-pointer
-        
         ">
           {children}
         </button>

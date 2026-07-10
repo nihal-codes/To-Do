@@ -5,7 +5,7 @@ import Task from "./components/Task"
 const App = () => { 
   return (
     <>
-      <div className="flex p-10 bg-gray-100 min-h-screen">
+      <div className="flex flex-col lg:flex-row p-3 lg:p-10 bg-gray-100 min-w-screen min-h-screen">
         <Header />
         <Task />
       </div>

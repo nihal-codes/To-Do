@@ -7,7 +7,7 @@ const Filter = ({filter, setFilter}) => {
 
   return (
     <>
-      <div className="flex gap-3 mb-5">
+      <div className="flex flex-wrap gap-3 mb-5">
         <FilterButton onClick={() => setFilter("all")}>
             All
         </FilterButton>
