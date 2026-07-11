@@ -291,7 +291,7 @@ const sortedTasks = [...filteredTasks].sort((a, b) => {
           
         </div>
         
-        <div className="flex lg:hidden items-center bg-white mt-8 justify-center border-2 w-full shadow-[4px_4px_0px_0px_black] rounded-lg py-2 gap-6">
+        <div className="flex fixed bottom-4 right-4 left-4 lg:hidden items-center bg-white mt-8 justify-center border-2 shadow-[4px_4px_0px_0px_black] rounded-lg py-2 gap-6">
             <Card3 
             bg={"bg-blue-200"} 
             text={"text-blue-900"} 
