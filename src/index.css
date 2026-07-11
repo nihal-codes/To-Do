@@ -1,10 +1,11 @@
 @import "tailwindcss";
 
 :root {
-  --pm: #4E8DD8;
-  --sc: #FF0080;
-  --dk: #1B1F3B;
-  --bg: #cac9c9;
+  --bg: #ebebeb;
+  --btn: #d2e854;
+  --cyan: #48f2fb;
+  --blue: #4ea3ba;
+  --pink: #E867EA;
 }
 
 @font-face {

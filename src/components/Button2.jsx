@@ -11,7 +11,7 @@ const Button2 = ({children, onClick}) => {
         text-black
         shadow-[2px_2px_0px_0px_black]
         px-2
-        py-1 
+        py-1
         transition-all duration-150
         active:translate-x-0.5
         active:translate-y-0.5

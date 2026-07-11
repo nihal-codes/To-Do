@@ -16,7 +16,7 @@ export default function FilterButton ({children, onClick}) {
         active:translate-x-0.5
         active:translate-y-0.5
         active:shadow-none
-        focus:bg-cyan-300
+        focus:bg-purple-300
         cursor-pointer
         ">
           {children}

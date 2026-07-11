@@ -3,11 +3,9 @@ import FilterButton from "./FilterButton";
 
 const Filter = ({filter, setFilter}) => {
 
-  
-
   return (
     <>
-      <div className="flex flex-wrap gap-3 mb-5">
+      <div className="flex flex-wrap gap-3">
         <FilterButton onClick={() => setFilter("all")}>
             All
         </FilterButton>

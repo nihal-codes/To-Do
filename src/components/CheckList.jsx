@@ -17,6 +17,7 @@ export default function Checklist({
         border-3
         border-black
         rounded-lg
+        w-[75%]
         p-3
         shadow-[4px_4px_0px_0px_black]
       `;
@@ -26,6 +27,7 @@ export default function Checklist({
       bg-white
       text-black
       border-3
+      w-[75%]
       border-black
       rounded-lg
       p-3
