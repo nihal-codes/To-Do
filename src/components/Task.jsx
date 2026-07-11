@@ -290,6 +290,44 @@ const sortedTasks = [...filteredTasks].sort((a, b) => {
           : <p className="opacity-80 mt-2  w-fit text-gray-700 cursor-pointer ">Nothing to see</p> }
           
         </div>
+        
+        <div className="flex lg:hidden items-center bg-white mt-8 justify-center border-2 w-full shadow-[4px_4px_0px_0px_black] rounded-lg py-2 gap-6">
+            <Card3 
+            bg={"bg-blue-200"} 
+            text={"text-blue-900"} 
+            icon={"ri-list-check"} 
+            value={allTasks} 
+            name={"All Tasks"}
+            border={"border-r"} p={"pr-4"}
+            />
+            
+            <Card3 
+            bg={"bg-orange-200"} 
+            text={"text-orange-600"} 
+            icon={"ri-time-line"} 
+            value={pendingTasks.length} 
+            name={"Pending"}
+            border={"border-r"} p={"pr-4"}
+            />
+
+            <Card3 
+            bg={"bg-green-200"} 
+            text={"text-green-700"} 
+            icon={"ri-checkbox-circle-line"} 
+            value={completedTasks.length} 
+            name={"Complete"}
+            border={"border-r"} p={"pr-4"}
+            />
+            <Card3 
+            bg={"bg-red-200"} 
+            text={"text-red-700"} 
+            icon={"ri-calendar-close-fill"} 
+            value={overdueTasks.length} 
+            name={"Overdue"}
+            border={"border-none"} p={"pr-0"}
+            />
+        </div>
+
       </div>
     </div>
 
