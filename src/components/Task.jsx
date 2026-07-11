@@ -245,7 +245,7 @@ const sortedTasks = [...filteredTasks].sort((a, b) => {
                   : "cards"
           )
           }>
-          {view === "cards" ? "Card View" : "CheckList View"}
+          {view === "cards" ? "Card View" : "CheckList"}
           </Button>
         </div>
 
